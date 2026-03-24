@@ -1,0 +1,11 @@
+*{
+    box-sizing: 0px;
+    margin: 0;
+}
+.top-container{
+    height: 500px;
+    border: 1px solid black;
+}
+.flex-container{
+    background-color: antiquewhite;
+}
